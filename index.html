@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZOFFYFEB - Joki Genshin Impact & Arknights Premium</title>
+    <!-- Meta SEO -->
+    <meta name="description" content="Joki cepat, aman, dan terpercaya untuk Genshin Impact & Arknights. Tingkatkan akun-mu tanpa keluar keringat bersama ZOFFYFEB. Pilot pro online 24/7.">
+    <meta name="keywords" content="joki genshin, joki arknights, pilot service genshin, zoffyfeb, joki murah, joki terpercaya, spiral abyss, sanity farming">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Main Style -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navigation Bar -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="logo" id="nav-logo">
+                <span class="logo-dot"></span>ZOFFY<span class="logo-highlight">FEB</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#layanan" class="nav-link">LAYANAN</a>
+                <a href="#cara-order" class="nav-link">CARA ORDER</a>
+                <a href="#testimonials" class="nav-link">TESTIMONI</a>
+                <a href="#kontak" class="nav-link">KONTAK</a>
+            </nav>
+            
+            <div class="nav-actions">
+                <button class="btn btn-order slanted-btn" onclick="openOrderModal()">
+                    <span class="slanted-btn-text">ORDER</span>
+                </button>
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer Overlay -->
+    <div class="mobile-drawer" id="mobile-drawer">
+        <div class="drawer-content">
+            <a href="#layanan" class="drawer-link">LAYANAN</a>
+            <a href="#cara-order" class="drawer-link">CARA ORDER</a>
+            <a href="#testimonials" class="drawer-link">TESTIMONI</a>
+            <a href="#kontak" class="drawer-link">KONTAK</a>
+            <button class="btn btn-order slanted-btn w-full" onclick="openOrderModal(); toggleMobileMenu();">
+                <span class="slanted-btn-text">ORDER</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+        <div class="hero-bg-glow"></div>
+        <div class="container hero-container">
+            <!-- HUD bracket corner elements -->
+            <div class="hud-corner top-left-bracket"></div>
+            <div class="hud-corner bottom-right-bracket"></div>
+            
+            <!-- Left Info -->
+            <div class="hero-info">
+                <!-- Background thin accent lines -->
+                <div class="hero-horizontal-line line-1"></div>
+                <div class="hero-horizontal-line line-2"></div>
+                
+                <div class="hero-badge">
+                    <span class="badge-hash">#</span> PILOT SERVICE
+                </div>
+                
+                <h1 class="hero-title animate-title">
+                    ZOFFYFEB
+                    <span class="hero-subtitle">GENSHIN & ARKNIGHTS</span>
+                </h1>
+                
+                <p class="hero-desc">
+                    Joki cepat, aman, dan terpercaya. Tingkatkan akun-mu tanpa keluar keringat. Dikerjakan langsung oleh pilot pro.
+                </p>
+                
+                <div class="hero-actions">
+                    <button class="btn btn-primary slanted-btn" onclick="openOrderModal()">
+                        <span class="slanted-btn-text">
+                            <!-- Crossed Swords SVG Icon -->
+                            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M14.5 17.5L3 6V3h3l11.5 11.5"/>
+                                <path d="M13 19l-2-2"/>
+                                <path d="M19 13l-2-2"/>
+                                <path d="M9.5 17.5L21 6V3h-3L6.5 14.5"/>
+                                <path d="M11 19l2-2"/>
+                                <path d="M5 13l2-2"/>
+                            </svg>
+                            PILIH GAME
+                        </span>
+                    </button>
+                    <a href="#cara-order" class="btn btn-secondary slanted-btn">
+                        <span class="slanted-btn-text">CARA ORDER</span>
+                    </a>
+                </div>
+                
+                <div class="hero-metrics">
+                    <div class="metric-item">
+                        <div class="metric-num">500+</div>
+                        <div class="metric-label">ORDER SELESAI</div>
+                    </div>
+                    <div class="metric-divider"></div>
+                    <div class="metric-item">
+                        <div class="metric-num">24/7</div>
+                        <div class="metric-label">ONLINE</div>
+                    </div>
+                    <div class="metric-divider"></div>
+                    <div class="metric-item">
+                        <div class="metric-num">5.0</div>
+                        <div class="metric-label">RATING</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Right Illustration Graphic -->
+            <div class="hero-graphic">
+                <!-- LIVE badge on top-right -->
+                <div class="live-pill">
+                    <span class="live-indicator"></span>LIVE
+                </div>
+                
+                <div class="graphic-glow"></div>
+                
+                <!-- Circle Frame Showcase for winking chibi composite -->
+                <div class="hero-circle-showcase">
+                    <img src="assets/hero_banner.jpg" alt="Zoffyfeb Circle Showcase" class="hero-circle-img">
+                </div>
+                
+                <!-- Floating gold stars outside circle exactly like in reference -->
+                <div class="decor-star star-outside star-top-left">
+                    <svg viewBox="0 0 24 24" fill="currentColor" class="star-svg"><path d="M12 0L14.6 9.4L24 12L14.6 14.6L12 24L9.4 14.6L0 12L9.4 9.4L12 0Z"/></svg>
+                </div>
+                <div class="decor-star star-outside star-bottom-left">
+                    <svg viewBox="0 0 24 24" fill="currentColor" class="star-svg"><path d="M12 0L14.6 9.4L24 12L14.6 14.6L12 24L9.4 14.6L0 12L9.4 9.4L12 0Z"/></svg>
+                </div>
+                <div class="decor-star star-outside star-mid-right">
+                    <svg viewBox="0 0 24 24" fill="currentColor" class="star-svg"><path d="M12 0L14.6 9.4L24 12L14.6 14.6L12 24L9.4 14.6L0 12L9.4 9.4L12 0Z"/></svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us Section -->
+    <section class="why-us-section" id="why-us">
+        <div class="container">
+            <div class="section-header align-center">
+                <div class="section-tag-line">
+                    <span class="tag-line"></span>WHY US<span class="tag-line"></span>
+                </div>
+                <h2 class="section-title">KENAPA ZOFFYFEB?</h2>
+            </div>
+            
+            <div class="why-us-grid">
+                <!-- Card 1 -->
+                <div class="why-card slanted-card">
+                    <div class="why-icon-container">
+                        <svg class="why-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+                            <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                        </svg>
+                    </div>
+                    <h3 class="why-card-title">100% Aman</h3>
+                    <p class="why-card-desc">Privacy & akun dijamin aman tanpa risiko banned karena proses murni pengerjaan tangan.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="why-card slanted-card">
+                    <div class="why-icon-container">
+                        <svg class="why-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+                        </svg>
+                    </div>
+                    <h3 class="why-card-title">Super Cepat</h3>
+                    <p class="why-card-desc">Pengerjaan kilat dan terjadwal dengan pilot berpengalaman yang siap mengejar batas waktu.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="why-card slanted-card">
+                    <div class="why-icon-container">
+                        <svg class="why-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="why-card-title">Live Update</h3>
+                    <p class="why-card-desc">Progress real-time langsung dikirim ke chat WhatsApp pribadi Anda setiap sesi joki selesai.</p>
+                </div>
+                <!-- Card 4 -->
+                <div class="why-card slanted-card">
+                    <div class="why-icon-container">
+                        <svg class="why-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3 class="why-card-title">Garansi</h3>
+                    <p class="why-card-desc">Jaminan penyelesaian joki tepat waktu. Tidak sesuai target? Uang kembali 100% tanpa ribet.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How to Order Section -->
+    <section class="how-to-section" id="cara-order">
+        <div class="container">
+            <div class="section-header align-center">
+                <div class="section-tag-line">
+                    <span class="tag-line"></span>HOW TO<span class="tag-line"></span>
+                </div>
+                <h2 class="section-title gradient-text">CARA ORDER</h2>
+                <p class="section-desc">Hanya 4 langkah mudah untuk mulai joki bersama kami.</p>
+            </div>
+            
+            <div class="how-to-grid">
+                <!-- Step 1 -->
+                <div class="step-card slanted-card">
+                    <div class="step-header">
+                        <div class="step-icon-wrapper">
+                            <svg class="step-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M9 11l3 3L22 4"/>
+                                <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+                            </svg>
+                        </div>
+                        <span class="step-num">01</span>
+                    </div>
+                    <h3 class="step-title">Pilih Game & Paket</h3>
+                    <p class="step-desc">Klik game yang ingin di-joki, lalu pilih paket sesuai kebutuhan akun-mu.</p>
+                </div>
+                
+                <!-- Step 2 (Highlighted/Active style like in references) -->
+                <div class="step-card slanted-card highlighted-step">
+                    <div class="step-header">
+                        <div class="step-icon-wrapper">
+                            <svg class="step-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                            </svg>
+                        </div>
+                        <span class="step-num">02</span>
+                    </div>
+                    <h3 class="step-title">Chat Admin</h3>
+                    <p class="step-desc">Hubungi admin via WhatsApp untuk mengonfirmasi detail akun dan target.</p>
+                </div>
+                
+                <!-- Step 3 -->
+                <div class="step-card slanted-card">
+                    <div class="step-header">
+                        <div class="step-icon-wrapper">
+                            <svg class="step-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="5" width="20" height="14" rx="2" ry="2"/>
+                                <line x1="2" y1="10" x2="22" y2="10"/>
+                            </svg>
+                        </div>
+                        <span class="step-num">03</span>
+                    </div>
+                    <h3 class="step-title">Bayar & Konfirmasi</h3>
+                    <p class="step-desc">Lakukan pembayaran aman via QRIS, transfer bank, atau e-wallet pilihan.</p>
+                </div>
+                
+                <!-- Step 4 -->
+                <div class="step-card slanted-card">
+                    <div class="step-header">
+                        <div class="step-icon-wrapper">
+                            <svg class="step-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="22" y1="2" x2="11" y2="13"/>
+                                <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                            </svg>
+                        </div>
+                        <span class="step-num">04</span>
+                    </div>
+                    <h3 class="step-title">Joki Dimulai</h3>
+                    <p class="step-desc">Pilot mulai bekerja secara profesional, progress dilaporkan real-time ke chat-mu.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services / Pilih Game Section -->
+    <section class="layanan-section" id="layanan">
+        <div class="container">
+            <div class="section-header align-center">
+                <div class="section-tag-line">
+                    <span class="tag-line"></span>LAYANAN<span class="tag-line"></span>
+                </div>
+                <h2 class="section-title gradient-text">PILIH GAME-MU</h2>
+                <p class="section-desc">Klik game di bawah untuk melihat detail paket dan estimasi harga joki.</p>
+            </div>
+            
+            <div class="game-cards-grid">
+                <!-- Genshin Card -->
+                <div class="game-card slanted-card" onclick="openGameDetail('genshin')">
+                    <div class="game-image-container">
+                        <img src="assets/genshin_chibi.jpg" alt="Genshin Impact Joki" class="game-img">
+                        <span class="game-badge">AVAILABLE</span>
+                        <div class="game-image-overlay"></div>
+                    </div>
+                    <div class="game-content">
+                        <span class="game-sub">Teyvat Expedition</span>
+                        <h3 class="game-title">GENSHIN IMPACT</h3>
+                        <p class="game-desc">Daily Commissions, Spiral Abyss 9-12, material farming lengkap, dan eksplorasi map.</p>
+                        <div class="game-footer">
+                            <span class="btn-select">PILIH PAKET</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Arknights Card -->
+                <div class="game-card slanted-card" onclick="openGameDetail('arknights')">
+                    <div class="game-image-container">
+                        <img src="assets/arknights_chibi.jpg" alt="Arknights Joki" class="game-img">
+                        <span class="game-badge">AVAILABLE</span>
+                        <div class="game-image-overlay"></div>
+                    </div>
+                    <div class="game-content">
+                        <span class="game-sub">Endfield Operations</span>
+                        <h3 class="game-title">ARKNIGHTS</h3>
+                        <p class="game-desc">Daily missions, sanity farming, story, clearance event terbatas, dan leveling operator.</p>
+                        <div class="game-footer">
+                            <span class="btn-select">PILIH PAKET</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial Section -->
+    <section class="testimonial-section" id="testimonials">
+        <div class="testimonial-glow"></div>
+        <div class="container">
+            <div class="section-header align-center">
+                <div class="section-tag-line">
+                    <span class="tag-line"></span>TESTIMONI<span class="tag-line"></span>
+                </div>
+                <h2 class="section-title">APA KATA MEREKA?</h2>
+                <p class="section-desc">Testimoni nyata dari pelanggan setia joki ZOFFYFEB.</p>
+            </div>
+            
+            <div class="testimonial-slider-container">
+                <div class="testimonial-wrapper" id="testimonial-wrapper">
+                    <!-- Slide 1 -->
+                    <div class="testimonial-card slanted-card active-slide">
+                        <div class="testi-stars">
+                            ★★★★★
+                        </div>
+                        <p class="testi-text">
+                            "Abyss lantai 12 kelar kurang dari 30 menit! Gila pilotnya pro banget, ga cuma cepet tapi akun juga aman. Dikasih ss progress pas kelar lagi."
+                        </p>
+                        <div class="testi-author">
+                            <div class="author-avatar">R</div>
+                            <div class="author-info">
+                                <h4 class="author-name">Rian K.</h4>
+                                <span class="author-meta">Genshin Player - AR 58</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Slide 2 -->
+                    <div class="testimonial-card slanted-card">
+                        <div class="testi-stars">
+                            ★★★★★
+                        </div>
+                        <p class="testi-text">
+                            "Jasa sanity farming event arknights paling worth it. Murah meriah, respon admin ramah dan cepet banget tanggapannya. Recommended!"
+                        </p>
+                        <div class="testi-author">
+                            <div class="author-avatar">D</div>
+                            <div class="author-info">
+                                <h4 class="author-name">Devi M.</h4>
+                                <span class="author-meta">Arknights Player - LV 92</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3 -->
+                    <div class="testimonial-card slanted-card">
+                        <div class="testi-stars">
+                            ★★★★★
+                        </div>
+                        <p class="testi-text">
+                            "Udah order yang ketiga kalinya joki daily commission. Sangat membantu buat yang sibuk kerjaan kantor ga sempet login. Terpercaya pokoknya."
+                        </p>
+                        <div class="testi-author">
+                            <div class="author-avatar">A</div>
+                            <div class="author-info">
+                                <h4 class="author-name">Aris S.</h4>
+                                <span class="author-meta">Genshin Player - AR 56</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-controls">
+                    <button class="testi-control-btn prev-btn" id="prev-testi" aria-label="Previous Testimonial">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 19l-7-7 7-7"/></svg>
+                    </button>
+                    <div class="testi-dots" id="testi-dots">
+                        <span class="testi-dot active" data-index="0"></span>
+                        <span class="testi-dot" data-index="1"></span>
+                        <span class="testi-dot" data-index="2"></span>
+                    </div>
+                    <button class="testi-control-btn next-btn" id="next-testi" aria-label="Next Testimonial">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 5l7 7-7 7"/></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="kontak">
+        <div class="container">
+            <div class="contact-panel slanted-card">
+                <div class="contact-tag-line">
+                    <span class="tag-line"></span>KONTAK<span class="tag-line"></span>
+                </div>
+                
+                <h2 class="contact-title">SIAP NAIK RANK?</h2>
+                <p class="contact-desc">
+                    Hubungi kami di WhatsApp atau Discord. Pilot kami online 24/7 siap bantu akun-mu.
+                </p>
+                
+                <div class="contact-actions">
+                    <a href="https://wa.me/6281234567890?text=Halo%20Zoffyfeb%20saya%20tertarik%20order%20joki" target="_blank" rel="noopener" class="btn btn-whatsapp slanted-btn">
+                        <span class="slanted-btn-text">
+                            <!-- WhatsApp Custom SVG -->
+                            <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12.012 2C6.48 2 2 6.48 2 12.012c0 1.764.468 3.42 1.284 4.872L2 22l5.244-1.284a9.914 9.914 0 0 0 4.764 1.284c5.532 0 10.012-4.48 10.012-10.012C22.02 6.48 17.544 2 12.012 2zm6.36 13.98c-.264.744-1.308 1.356-2.124 1.524-.564.12-1.308.216-3.804-.828-3.192-1.32-5.244-4.572-5.4-4.788-.156-.216-1.272-1.692-1.272-3.228 0-1.536.804-2.292 1.092-2.592.288-.3.636-.372.84-.372.156 0 .312.012.444.024.132.012.312-.048.492.384.18.444.624 1.524.684 1.644.06.12.096.264.012.432-.084.168-.132.264-.264.42-.132.156-.276.348-.396.468-.132.132-.264.276-.108.54.156.264.696 1.152 1.488 1.86.108.096 1.02 1.62 2.508 2.22.252.102.48.162.636.216.276.084.528.072.732.048.228-.036.708-.288.804-.564.096-.276.096-.516.072-.564-.024-.048-.096-.072-.204-.12z"/>
+                            </svg>
+                            WHATSAPP
+                        </span>
+                    </a>
+                    
+                    <a href="https://discord.gg/inviteplaceholder" target="_blank" rel="noopener" class="btn btn-discord slanted-btn">
+                        <span class="slanted-btn-text">
+                            <!-- Discord Custom SVG -->
+                            <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0c-.172-.393-.412-.875-.63-1.25a.079.079 0 0 0-.078-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.094 13.094 0 0 1-1.873-.894.077.077 0 0 1-.008-.128c.126-.093.252-.19.372-.287a.075.075 0 0 1 .077-.011c3.92 1.793 8.18 1.793 12.061 0a.073.073 0 0 1 .078.009c.12.099.246.195.373.289a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.894.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.156-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.156 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.156-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.156 2.418z"/>
+                            </svg>
+                            DISCORD
+                        </span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Game Detail & Pricing Page (Hidden by default) -->
+    <div class="game-detail-section hidden" id="game-detail-section">
+
+        <!-- Background Glow Layers -->
+        <div class="gd-bg-glow gd-bg-glow-tl"></div>
+        <div class="gd-bg-glow gd-bg-glow-br"></div>
+
+        <div class="gd-inner container">
+
+            <!-- Back Button -->
+            <button class="gd-back-btn" onclick="closeGameDetail()" id="gd-back-btn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+                KEMBALI
+            </button>
+
+            <!-- Game Detail Banner Card -->
+            <div class="gd-banner-card">
+                <div class="gd-banner-left">
+                    <span class="gd-sub-badge" id="gd-sub-badge">TEYVAT EXPEDITION</span>
+                    <h1 class="gd-game-title" id="gd-game-title">GENSHIN IMPACT</h1>
+                    <p class="gd-service-label">PILOT SERVICE</p>
+                    <p class="gd-game-desc" id="gd-game-desc">Daily commission, Spiral Abyss 36&#9733;, farming material, hingga AR up.<br>Dikerjakan pilot pro berpengalaman 5+ tahun.</p>
+                </div>
+                <div class="gd-banner-right">
+                    <div class="gd-avatar-ring">
+                        <div class="gd-avatar-glow"></div>
+                        <div class="gd-avatar-circle">
+                            <img src="assets/genshin_chibi.jpg" alt="Game Chibi" class="gd-avatar-img" id="gd-avatar-img">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pricing Header -->
+            <div class="gd-pricing-header">
+                <div class="gd-pricing-label">
+                    <span class="tag-line"></span>PRICING<span class="tag-line"></span>
+                </div>
+                <h2 class="gd-pricing-title">PAKET HARGA</h2>
+                <p class="gd-pricing-sub" id="gd-pricing-sub">Pilih paket joki Genshin Impact yang sesuai kebutuhanmu.</p>
+            </div>
+
+            <!-- Pricing Tier Cards -->
+            <div class="gd-pricing-grid" id="gd-pricing-grid">
+                <!-- Populated via JS -->
+            </div>
+
+            <!-- WhatsApp Consultation Button -->
+            <div class="gd-cta-footer">
+                <a href="#" class="btn btn-whatsapp slanted-btn gd-wa-btn" id="gd-wa-btn" target="_blank" rel="noopener">
+                    <span class="slanted-btn-text">
+                        <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12.012 2C6.48 2 2 6.48 2 12.012c0 1.764.468 3.42 1.284 4.872L2 22l5.244-1.284a9.914 9.914 0 0 0 4.764 1.284c5.532 0 10.012-4.48 10.012-10.012C22.02 6.48 17.544 2 12.012 2zm6.36 13.98c-.264.744-1.308 1.356-2.124 1.524-.564.12-1.308.216-3.804-.828-3.192-1.32-5.244-4.572-5.4-4.788-.156-.216-1.272-1.692-1.272-3.228 0-1.536.804-2.292 1.092-2.592.288-.3.636-.372.84-.372.156 0 .312.012.444.024.132.012.312-.048.492.384.18.444.624 1.524.684 1.644.06.12.096.264.012.432-.084.168-.132.264-.264.42-.132.156-.276.348-.396.468-.132.132-.264.276-.108.54.156.264.696 1.152 1.488 1.86.108.096 1.02 1.62 2.508 2.22.252.102.48.162.636.216.276.084.528.072.732.048.228-.036.708-.288.804-.564.096-.276.096-.516.072-.564-.024-.048-.096-.072-.204-.12z"/>
+                        </svg>
+                        KONSULTASI VIA WHATSAPP
+                    </span>
+                </a>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Genshin Detail & Map Catalog Page (Hidden by default) -->
+    <div class="genshin-detail-section hidden" id="genshin-detail-section">
+        <!-- Floating canvas for particle effects -->
+        <canvas id="genshin-particles"></canvas>
+
+        <!-- Background Glow Layers -->
+        <div class="gd-bg-glow gd-bg-glow-tl" style="background: radial-gradient(circle, rgba(230, 30, 42, 0.25) 0%, transparent 70%);"></div>
+        <div class="gd-bg-glow gd-bg-glow-br" style="background: radial-gradient(circle, rgba(230, 30, 42, 0.15) 0%, transparent 70%);"></div>
+
+        <div class="gd-inner container">
+
+            <!-- Back Button -->
+            <button class="gd-back-btn" onclick="closeGameDetail()">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+                KEMBALI
+            </button>
+
+            <!-- Game Detail Banner Card -->
+            <div class="gd-banner-card genshin-banner-card">
+                <div class="gd-banner-left">
+                    <span class="gd-sub-badge">TEYVAT OPERATIONS</span>
+                    <h1 class="gd-game-title">GENSHIN IMPACT</h1>
+                    <p class="gd-service-label">PREMIUM EXPEDITION PILOT</p>
+                    <p class="gd-game-desc">Eksplorasi map, oculus hunting, quest line, hingga achievement unlock.<br>Dikerjakan pilot profesional 24/7 dengan enkripsi keamanan tingkat tinggi.</p>
+                </div>
+                <div class="gd-banner-right">
+                    <div class="gd-avatar-ring">
+                        <div class="gd-avatar-glow"></div>
+                        <div class="gd-avatar-circle">
+                            <img src="assets/genshin_chibi.jpg" alt="Genshin Impact Chibi" class="gd-avatar-img">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pricing Header -->
+            <div class="gd-pricing-header">
+                <div class="gd-pricing-label">
+                    <span class="tag-line"></span>REGIONS CATALOG<span class="tag-line"></span>
+                </div>
+              <h2 class="gd-pricing-title"
+style="
+background: linear-gradient(135deg, #FFF 30%, #FF3b47 100%);
+-webkit-background-clip: text;
+background-clip: text;
+-webkit-text-fill-color: transparent;
+">
+KATALOG JOKI MAP
+</h2>
+                <p class="gd-pricing-sub">Pilih region Teyvat yang ingin kamu selesaikan. Hover card untuk cinematic preview.</p>
+            </div>
+
+            <!-- Horizontal Cards Map Catalog Grid -->
+            <div class="genshin-regions-catalog" id="genshin-regions-catalog">
+                <!-- Dynamically populated via JS -->
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <p class="footer-copy">ZOFFYFEB &copy; 2026</p>
+            <p class="footer-links">Pilot Service &bull; Genshin Impact &bull; Arknights Endfield</p>
+        </div>
+    </footer>
+
+    <!-- Interactive Pricing & Order Modal -->
+    <div class="order-modal" id="order-modal">
+        <div class="modal-overlay" onclick="closeOrderModal()"></div>
+        <div class="modal-card slanted-card">
+            <button class="modal-close" onclick="closeOrderModal()" aria-label="Close Modal">&times;</button>
+            <h3 class="modal-title">FORM PEMESANAN</h3>
+            <p class="modal-subtitle">Silakan pilih game, paket, dan isi detail untuk joki kilat.</p>
+            
+            <form id="order-form" onsubmit="handleOrderSubmit(event)">
+                <!-- 1. Game Selection -->
+                <div class="form-group">
+                    <label class="form-label">1. Pilih Game</label>
+                    <div class="game-toggle-container">
+                        <label class="game-toggle-btn">
+                            <input type="radio" name="game" value="genshin" checked onchange="updatePackages()">
+                            <span class="game-toggle-label">GENSHIN IMPACT</span>
+                        </label>
+                        <label class="game-toggle-btn">
+                            <input type="radio" name="game" value="arknights" onchange="updatePackages()">
+                            <span class="game-toggle-label">ARKNIGHTS</span>
+                        </label>
+                    </div>
+                </div>
+                
+                <!-- 2. Package Selection -->
+                <div class="form-group">
+                    <label class="form-label">2. Pilih Paket Joki</label>
+                    <select class="form-select" id="package-select" onchange="calculatePrice()">
+                        <!-- Options will be populated via JS -->
+                    </select>
+                </div>
+                
+                <!-- 3. Quantity / Duration (Multiplier) -->
+                <div class="form-group" id="qty-group">
+                    <label class="form-label" id="qty-label">3. Jumlah / Hari</label>
+                    <div class="qty-control">
+                        <button type="button" class="qty-btn" onclick="adjustQty(-1)">-</button>
+                        <input type="number" id="order-qty" value="1" min="1" max="100" onchange="calculatePrice()">
+                        <button type="button" class="qty-btn" onclick="adjustQty(1)">+</button>
+                    </div>
+                </div>
+                
+                <!-- 4. Price Display -->
+                <div class="price-display-box">
+                    <div class="price-label">ESTIMASI TOTAL HARGA:</div>
+                    <div class="price-val" id="total-price-display">Rp 0</div>
+                </div>
+                
+                <!-- 5. User Details -->
+                <div class="form-group">
+                    <label class="form-label" for="user-name">4. Nama Kamu (Panggilan)</label>
+                    <input type="text" id="user-name" class="form-input" placeholder="Masukkan nama panggilanmu" required>
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label" for="user-notes">5. Catatan Tambahan (Opsional)</label>
+                    <textarea id="user-notes" class="form-input text-area" placeholder="Contoh: Joki harian 7 hari untuk AR 55, char DPS Hu Tao."></textarea>
+                </div>
+                
+                <!-- Action Button -->
+                <button type="submit" class="btn btn-primary slanted-btn w-full margin-top-sm">
+                    <span class="slanted-btn-text">
+                        <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12.012 2C6.48 2 2 6.48 2 12.012c0 1.764.468 3.42 1.284 4.872L2 22l5.244-1.284a9.914 9.914 0 0 0 4.764 1.284c5.532 0 10.012-4.48 10.012-10.012C22.02 6.48 17.544 2 12.012 2zm6.36 13.98c-.264.744-1.308 1.356-2.124 1.524-.564.12-1.308.216-3.804-.828-3.192-1.32-5.244-4.572-5.4-4.788-.156-.216-1.272-1.692-1.272-3.228 0-1.536.804-2.292 1.092-2.592.288-.3.636-.372.84-.372.156 0 .312.012.444.024.132.012.312-.048.492.384.18.444.624 1.524.684 1.644.06.12.096.264.012.432-.084.168-.132.264-.264.42-.132.156-.276.348-.396.468-.132.132-.264.276-.108.54.156.264.696 1.152 1.488 1.86.108.096 1.02 1.62 2.508 2.22.252.102.48.162.636.216.276.084.528.072.732.048.228-.036.708-.288.804-.564.096-.276.096-.516.072-.564-.024-.048-.096-.072-.204-.12z"/>
+                        </svg>
+                        KIRIM VIA WHATSAPP
+                    </span>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Dedicated Premium Genshin Order Modal -->
+    <div class="order-modal genshin-order-modal-wrapper" id="genshin-order-modal">
+        <div class="modal-overlay" onclick="closeGenshinOrderModal()"></div>
+        <div class="modal-card genshin-modal-card slanted-card">
+            <button class="modal-close" onclick="closeGenshinOrderModal()" aria-label="Close Modal">&times;</button>
+            
+            <div class="genshin-modal-header">
+                <div class="modal-element-glow" id="genshin-modal-element-glow"></div>
+                <h3 class="modal-title genshin-modal-title">FORM ORDER JOKI</h3>
+                <p class="modal-subtitle genshin-modal-subtitle">Region: <span id="genshin-modal-region-name" style="color: var(--accent-red); font-weight: 800; text-transform: uppercase;">Mondstadt</span></p>
+            </div>
+            
+            <form id="genshin-order-form" onsubmit="handleGenshinOrderSubmit(event)">
+                <!-- Dropdown Paket -->
+                <div class="form-group">
+                    <label class="form-label text-neon-red">1. PILIH PAKET REGION</label>
+                    <select class="form-select genshin-form-input" id="genshin-package-select" onchange="calculateGenshinPrice()" required>
+                        <!-- Populated via JS -->
+                    </select>
+                </div>
+                
+                <!-- Multiplier Quantity/Jumlah -->
+                <div class="form-group">
+                    <label class="form-label text-neon-red" id="genshin-qty-label">2. JUMLAH ORDER (PAKET)</label>
+                    <div class="qty-control genshin-qty-control">
+                        <button type="button" class="qty-btn" onclick="adjustGenshinQty(-1)">-</button>
+                        <input type="number" id="genshin-order-qty" value="1" min="1" max="100" onchange="calculateGenshinPrice()">
+                        <button type="button" class="qty-btn" onclick="adjustGenshinQty(1)">+</button>
+                    </div>
+                </div>
+
+                <!-- Input Nama / IGN -->
+                <div class="form-group">
+                    <label class="form-label text-neon-red" for="genshin-user-name">3. NAMA / IN-GAME NICKNAME (IGN)</label>
+                    <input type="text" id="genshin-user-name" class="form-input genshin-form-input" placeholder="Contoh: Traveler Zoffy" required>
+                </div>
+                
+                <!-- Input UID Genshin -->
+                <div class="form-group">
+                    <label class="form-label text-neon-red" for="genshin-user-uid">4. UID GENSHIN IMPACT</label>
+                    <input type="text" id="genshin-user-uid" class="form-input genshin-form-input" placeholder="Contoh: 812345678" required pattern="\d{9}" title="UID harus berupa 9 digit angka">
+                </div>
+
+                <!-- Dropdown Server -->
+                <div class="form-group">
+                    <label class="form-label text-neon-red" for="genshin-server-select">5. SERVER AKUN</label>
+                    <select class="form-select genshin-form-input" id="genshin-server-select" required>
+                        <option value="Asia">Asia</option>
+                        <option value="America">America</option>
+                        <option value="Europe">Europe</option>
+                        <option value="TW/HK/MO">TW/HK/MO</option>
+                    </select>
+                </div>
+                
+                <!-- Textarea catatan opsional -->
+                <div class="form-group">
+                    <label class="form-label text-neon-red" for="genshin-user-notes">6. CATATAN TAMBAHAN (OPSIONAL)</label>
+                    <textarea id="genshin-user-notes" class="form-input text-area genshin-form-input" placeholder="Contoh: Fokus exploration area utara, gunakan Resin untuk farm Crimson Witch, dsb."></textarea>
+                </div>
+
+                <!-- Price Display -->
+                <div class="price-display-box genshin-price-box">
+                    <div class="price-label">ESTIMASI TOTAL HARGA:</div>
+                    <div class="price-val" id="genshin-total-price-display">Rp 0</div>
+                </div>
+                
+                <!-- Action Button -->
+                <button type="submit" class="btn btn-primary slanted-btn w-full genshin-submit-btn margin-top-sm">
+                    <span class="slanted-btn-text">
+                        <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12.012 2C6.48 2 2 6.48 2 12.012c0 1.764.468 3.42 1.284 4.872L2 22l5.244-1.284a9.914 9.914 0 0 0 4.764 1.284c5.532 0 10.012-4.48 10.012-10.012C22.02 6.48 17.544 2 12.012 2zm6.36 13.98c-.264.744-1.308 1.356-2.124 1.524-.564.12-1.308.216-3.804-.828-3.192-1.32-5.244-4.572-5.4-4.788-.156-.216-1.272-1.692-1.272-3.228 0-1.536.804-2.292 1.092-2.592.288-.3.636-.372.84-.372.156 0 .312.012.444.024.132.012.312-.048.492.384.18.444.624 1.524.684 1.644.06.12.096.264.012.432-.084.168-.132.264-.264.42-.132.156-.276.348-.396.468-.132.132-.264.276-.108.54.156.264.696 1.152 1.488 1.86.108.096 1.02 1.62 2.508 2.22.252.102.48.162.636.216.276.084.528.072.732.048.228-.036.708-.288.804-.564.096-.276.096-.516.072-.564-.024-.048-.096-.072-.204-.12z"/>
+                        </svg>
+                        Kirim ke WhatsApp →
+                    </span>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Dedicated Premium Genshin Price List Modal -->
+    <div class="order-modal genshin-pricelist-modal-wrapper" id="genshin-pricelist-modal">
+        <div class="modal-overlay" onclick="closeGenshinPricelistModal()"></div>
+        <div class="modal-card genshin-pricelist-card slanted-card">
+            <button class="modal-close" onclick="closeGenshinPricelistModal()" aria-label="Close Modal">&times;</button>
+            
+            <div class="genshin-pricelist-header">
+                <span class="genshin-pricelist-subtitle" id="genshin-price-subtitle">City of Freedom</span>
+                <h2 class="genshin-pricelist-title" id="genshin-price-title">Mondstadt</h2>
+            </div>
+            
+            <div class="genshin-pricelist-content" id="genshin-pricelist-categories">
+                <!-- Dynamically populated via JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Main JavaScript Logic -->
+    <script src="script.js"></script>
+</body>
+</html>
